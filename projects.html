@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Projects portfolio of Sneha G A — IntelliCourseAI, PALASH-AI, SmartSpend Personal Expense Tracker, Notes App, and SecurePass Password Generator." />
+  <title>Projects | Sneha G A</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="projects">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <canvas id="gold-particles" class="particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- Shared Site Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="Sneha G A — Home">
+        <span class="brand-monogram" aria-hidden="true">S</span>
+        <span class="brand-name">Sneha G A</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-controls="primary-nav"
+        aria-expanded="false"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="biodata.html" class="nav-link">Bio-Data</a></li>
+          <li><a href="certifications.html" class="nav-link">Certifications</a></li>
+          <li><a href="projects.html" class="nav-link active" aria-current="page">Projects</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <div>
+          <p class="page-eyebrow">Software Showcase</p>
+          <h1 class="page-title">Projects</h1>
+          <p class="page-subtitle">
+            Selected project concepts and software explorations. Live links and repositories will be activated as they are published.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="card-grid card-grid--3">
+          <!-- Project 1: IntelliCourseAI -->
+          <article class="gold-card project-card reveal">
+            <div class="project-media">
+              <!--
+                HOW TO ADD A SCREENSHOT:
+                Save an image at "images/projects/intellicourseai.jpg".
+                Until then, the golden gradient SVG placeholder renders cleanly.
+              -->
+              <img
+                src="images/projects/intellicourseai.jpg"
+                alt="Preview illustration for IntelliCourseAI"
+                class="has-fallback"
+                data-fallback-id="proj-fallback-1"
+              />
+              <div id="proj-fallback-1" class="media-placeholder">
+                <svg viewBox="0 0 400 250" width="100%" height="100%" role="img" aria-label="IntelliCourseAI illustration">
+                  <defs>
+                    <linearGradient id="projGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#1d170b" />
+                      <stop offset="55%" stop-color="#111111" />
+                      <stop offset="100%" stop-color="#080808" />
+                    </linearGradient>
+                  </defs>
+                  <rect width="400" height="250" fill="url(#projGrad1)" />
+                  <rect x="65" y="42" width="270" height="166" rx="12" fill="#141414" stroke="#d4af37" stroke-opacity="0.45" />
+                  <line x1="92" y1="82" x2="225" y2="82" stroke="#e6c77a" stroke-width="3" stroke-linecap="round" />
+                  <rect x="92" y="106" width="18" height="18" rx="4" fill="none" stroke="#f5c542" stroke-width="2" />
+                  <path d="M96 115l4 4 7-8" fill="none" stroke="#f5c542" stroke-width="2" stroke-linecap="round" />
+                  <line x1="124" y1="115" x2="290" y2="115" stroke="#b5b5b5" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round" />
+                  <rect x="92" y="142" width="18" height="18" rx="4" fill="none" stroke="#d4af37" stroke-width="2" />
+                  <line x1="124" y1="151" x2="265" y2="151" stroke="#b5b5b5" stroke-opacity="0.45" stroke-width="2.5" stroke-linecap="round" />
+                  <rect x="92" y="176" width="18" height="18" rx="4" fill="none" stroke="#d4af37" stroke-opacity="0.6" stroke-width="2" />
+                  <line x1="124" y1="185" x2="240" y2="185" stroke="#b5b5b5" stroke-opacity="0.35" stroke-width="2.5" stroke-linecap="round" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <span class="project-status">09/2026 &ndash; 10/2026</span>
+              <h2 class="card-title">IntelliCourseAI &ndash; AI-Powered Intelligent Course Builder</h2>
+              <p class="card-text">
+                Developing an AI-powered platform for personalized course generation, adaptive learning, AI tutoring, and automated quizzes and assessments.
+              </p>
+
+              <ul class="tag-list" aria-label="Technologies">
+                <li class="tag">Python</li>
+                <li class="tag">Flask</li>
+                <li class="tag">React.js</li>
+                <li class="tag">MySQL</li>
+                <li class="tag">Generative AI API</li>
+                <li class="tag">Tailwind CSS</li>
+              </ul>
+
+              <div class="card-actions">
+                <a href="https://github.com/snehaambiga2006-lgtm" class="btn btn-outline btn-sm" target="_blank" rel="noopener noreferrer">
+                  GitHub Profile
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: PALASH-AI -->
+          <article class="gold-card project-card reveal">
+            <div class="project-media">
+              <!--
+                HOW TO ADD A SCREENSHOT:
+                Save an image at "images/projects/palash-ai.jpg".
+              -->
+              <img
+                src="images/projects/palash-ai.jpg"
+                alt="Preview illustration for PALASH-AI"
+                class="has-fallback"
+                data-fallback-id="proj-fallback-2"
+              />
+              <div id="proj-fallback-2" class="media-placeholder">
+                <svg viewBox="0 0 400 250" width="100%" height="100%" role="img" aria-label="PALASH-AI illustration">
+                  <defs>
+                    <linearGradient id="projGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#1a150a" />
+                      <stop offset="55%" stop-color="#121212" />
+                      <stop offset="100%" stop-color="#070707" />
+                    </linearGradient>
+                  </defs>
+                  <rect width="400" height="250" fill="url(#projGrad2)" />
+                  <circle cx="200" cy="125" r="72" fill="none" stroke="#d4af37" stroke-opacity="0.35" stroke-dasharray="5 5" />
+                  <circle cx="200" cy="125" r="44" fill="none" stroke="#e6c77a" stroke-width="1.8" />
+                  <path d="M118 125h36M246 125h36M200 45v34M200 171v34" stroke="#d4af37" stroke-width="2" stroke-linecap="round" />
+                  <circle cx="200" cy="125" r="10" fill="#f5c542" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <span class="project-status">09/2026 &ndash; 10/2026</span>
+              <h2 class="card-title">PALASH-AI &ndash; Tribal Language Translation Platform</h2>
+              <p class="card-text">
+                Developing an AI-powered multilingual platform to overcome tribal language barriers in Jharkhand through Ho, Mundari, and Santhali speech recognition, translation, and voice synthesis.
+              </p>
+
+              <ul class="tag-list" aria-label="Technologies">
+                <li class="tag">Python</li>
+                <li class="tag">NLP</li>
+                <li class="tag">ASR</li>
+                <li class="tag">NMT</li>
+                <li class="tag">TTS</li>
+                <li class="tag">Deep Learning</li>
+              </ul>
+
+              <div class="card-actions">
+                <a href="https://github.com/snehaambiga2006-lgtm" class="btn btn-outline btn-sm" target="_blank" rel="noopener noreferrer">
+                  GitHub Profile
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: SmartSpend Expense Tracker -->
+          <article id="smartspend" class="gold-card project-card reveal">
+            <div class="project-media">
+              <!--
+                HOW TO ADD A SCREENSHOT:
+                Save an image at "images/projects/smartspend.jpg".
+              -->
+              <img
+                src="images/projects/smartspend.jpg"
+                alt="Preview illustration for SmartSpend Personal Expense Tracker"
+                class="has-fallback"
+                data-fallback-id="proj-fallback-3"
+              />
+              <div id="proj-fallback-3" class="media-placeholder">
+                <svg viewBox="0 0 400 250" width="100%" height="100%" role="img" aria-label="SmartSpend illustration">
+                  <defs>
+                    <linearGradient id="projGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#1e170a" />
+                      <stop offset="55%" stop-color="#111111" />
+                      <stop offset="100%" stop-color="#070707" />
+                    </linearGradient>
+                  </defs>
+                  <rect width="400" height="250" fill="url(#projGrad3)" />
+                  <rect x="75" y="55" width="250" height="140" rx="10" fill="#141414" stroke="#d4af37" stroke-opacity="0.45" />
+                  <rect x="108" y="135" width="24" height="38" rx="3" fill="#d4af37" fill-opacity="0.7" />
+                  <rect x="150" y="112" width="24" height="61" rx="3" fill="#e6c77a" fill-opacity="0.85" />
+                  <rect x="192" y="92" width="24" height="81" rx="3" fill="#f5c542" />
+                  <rect x="234" y="122" width="24" height="51" rx="3" fill="#d4af37" fill-opacity="0.75" />
+                  <rect x="276" y="102" width="24" height="71" rx="3" fill="#e6c77a" fill-opacity="0.9" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <span class="project-status">04/2026 &ndash; 05/2026</span>
+              <h2 class="card-title">SmartSpend &ndash; Personal Expense Tracker</h2>
+              <p class="card-text">
+                Developed a web-based expense tracker with secure login, expense categorization, interactive dashboards, spending analytics, and notifications.
+              </p>
+
+              <ul class="tag-list" aria-label="Technologies">
+                <li class="tag">Python</li>
+                <li class="tag">Flask</li>
+                <li class="tag">SQLite</li>
+                <li class="tag">HTML &amp; CSS</li>
+                <li class="tag">JavaScript</li>
+                <li class="tag">Chart.js</li>
+              </ul>
+
+              <div class="card-actions">
+                <a href="https://github.com/snehaambiga2006-lgtm/smartspend-expense-tracker" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">
+                  View on GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Notes App -->
+          <article class="gold-card project-card reveal">
+            <div class="project-media">
+              <!--
+                HOW TO ADD A SCREENSHOT:
+                Save an image at "images/projects/notes-app.jpg".
+              -->
+              <img
+                src="images/projects/notes-app.jpg"
+                alt="Preview illustration for Notes App"
+                class="has-fallback"
+                data-fallback-id="proj-fallback-4"
+              />
+              <div id="proj-fallback-4" class="media-placeholder">
+                <svg viewBox="0 0 400 250" width="100%" height="100%" role="img" aria-label="Notes App illustration">
+                  <defs>
+                    <linearGradient id="projGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#1b160b" />
+                      <stop offset="100%" stop-color="#080808" />
+                    </linearGradient>
+                  </defs>
+                  <rect width="400" height="250" fill="url(#projGrad4)" />
+                  <rect x="95" y="45" width="210" height="160" rx="10" fill="#141414" stroke="#d4af37" stroke-opacity="0.45" />
+                  <line x1="122" y1="84" x2="235" y2="84" stroke="#f5c542" stroke-width="3" stroke-linecap="round" />
+                  <line x1="122" y1="115" x2="278" y2="115" stroke="#b5b5b5" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round" />
+                  <line x1="122" y1="142" x2="262" y2="142" stroke="#b5b5b5" stroke-opacity="0.45" stroke-width="2.5" stroke-linecap="round" />
+                  <line x1="122" y1="169" x2="225" y2="169" stroke="#b5b5b5" stroke-opacity="0.35" stroke-width="2.5" stroke-linecap="round" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <span class="project-status">Python &bull; Productivity</span>
+              <h2 class="card-title">Notes App</h2>
+              <p class="card-text">
+                A notes application focused on creating, organizing, and managing personal notes through a simple user-oriented workflow.
+              </p>
+
+              <ul class="tag-list" aria-label="Technologies">
+                <li class="tag">Python</li>
+                <li class="tag">CRUD</li>
+                <li class="tag">Web</li>
+              </ul>
+
+              <div class="card-actions">
+                <a href="https://github.com/snehaambiga2006-lgtm/notes-app" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">
+                  View on GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: SecurePass Password Generator -->
+          <article class="gold-card project-card reveal">
+            <div class="project-media">
+              <!--
+                HOW TO ADD A SCREENSHOT:
+                Save an image at "images/projects/securepass.jpg".
+              -->
+              <img
+                src="images/projects/securepass.jpg"
+                alt="Preview illustration for SecurePass Password Generator"
+                class="has-fallback"
+                data-fallback-id="proj-fallback-5"
+              />
+              <div id="proj-fallback-5" class="media-placeholder">
+                <svg viewBox="0 0 400 250" width="100%" height="100%" role="img" aria-label="SecurePass Password Generator illustration">
+                  <defs>
+                    <linearGradient id="projGrad5" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#1d170b" />
+                      <stop offset="100%" stop-color="#080808" />
+                    </linearGradient>
+                  </defs>
+                  <rect width="400" height="250" fill="url(#projGrad5)" />
+                  <rect x="145" y="108" width="110" height="84" rx="12" fill="#141414" stroke="#d4af37" stroke-width="2" />
+                  <path d="M168 108V88a32 32 0 0 1 64 0v20" fill="none" stroke="#e6c77a" stroke-width="2.5" />
+                  <circle cx="200" cy="146" r="8" fill="#f5c542" />
+                  <path d="M200 154v16" stroke="#f5c542" stroke-width="2.5" stroke-linecap="round" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <span class="project-status">Python &bull; Security</span>
+              <h2 class="card-title">SecurePass Password Generator</h2>
+              <p class="card-text">
+                A password security utility focused on strong password generation, strength analysis, and a privacy-conscious workflow.
+              </p>
+
+              <ul class="tag-list" aria-label="Technologies">
+                <li class="tag">Python</li>
+                <li class="tag">Security</li>
+                <li class="tag">Testing</li>
+              </ul>
+
+              <div class="card-actions">
+                <a href="https://github.com/snehaambiga2006-lgtm/securepass-password-generator" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">
+                  View on GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!--
+          ===================================================================
+          TEMPLATE: ADD ANOTHER PROJECT CARD
+          Copy and uncomment the <article> block below to add a new project.
+          Save your optional preview image in "images/projects/your-image.jpg".
+          ===================================================================
+
+          <article class="gold-card project-card reveal">
+            <div class="project-media">
+              <img
+                src="images/projects/your-project.jpg"
+                alt="Preview for Your Project Name"
+                class="has-fallback"
+                data-fallback-id="proj-fallback-4"
+              />
+              <div id="proj-fallback-4" class="media-placeholder">
+                <svg viewBox="0 0 400 250" width="100%" height="100%" role="img" aria-label="Project placeholder illustration">
+                  <rect width="400" height="250" fill="#111111" />
+                  <rect x="80" y="55" width="240" height="140" rx="12" fill="none" stroke="#d4af37" stroke-opacity="0.5" />
+                  <text x="200" y="132" text-anchor="middle" fill="#e6c77a" font-family="Playfair Display, Georgia, serif" font-size="20">Project Preview</text>
+                </svg>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <span class="project-status">[Status]</span>
+              <h2 class="card-title">[Project Title]</h2>
+              <p class="card-text">[Short project description]</p>
+
+              <ul class="tag-list" aria-label="Technologies">
+                <li class="tag">[Tech 1]</li>
+                <li class="tag">[Tech 2]</li>
+              </ul>
+
+              <div class="card-actions">
+                <a href="https://your-project-url.example" class="btn btn-primary btn-sm" target="_blank" rel="noopener">
+                  View Project
+                </a>
+                <a href="https://github.com/your-username/your-repo" class="btn btn-outline btn-sm" target="_blank" rel="noopener">
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+          -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="decorative-line decorative-line--center" aria-hidden="true"></div>
+      <p class="footer-text">&copy; 2026 Sneha G A | Designed with <span aria-label="love">❤️</span></p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

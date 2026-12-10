@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bio-Data of Sneha G A — About Me, Personal Details, Education timeline, and Technical Skills." />
+  <title>Bio-Data | Sneha G A</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+    rel="stylesheet"
+  />
+  <!-- Devicon CDN for skill logos -->
+  <link
+    rel="stylesheet"
+    id="devicon-css"
+    href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="biodata" class="page-biodata">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <canvas id="gold-particles" class="particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- Shared Site Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="Sneha G A — Home">
+        <span class="brand-monogram" aria-hidden="true">S</span>
+        <span class="brand-name">Sneha G A</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-controls="primary-nav"
+        aria-expanded="false"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="biodata.html" class="nav-link active" aria-current="page">Bio-Data</a></li>
+          <li><a href="certifications.html" class="nav-link">Certifications</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="biodata-main">
+    <div class="container biodata-stack">
+      <!-- 1. About Me (Bio-Data heading directly above introduction) -->
+      <section id="about" class="biodata-section" aria-labelledby="biodata-heading">
+        <article class="gold-card about-grid biodata-about-card reveal">
+          <div class="biodata-intro-col">
+            <p class="page-eyebrow">Personal Profile</p>
+            <h1 id="biodata-heading" class="page-title biodata-title">Bio-Data</h1>
+            <p class="biodata-intro-text">
+              I am Sneha Ganapati Ambiga (Sneha G A), a Computer Science and Engineering undergraduate
+              skilled in Python, Java, C, SQL, and Web Development, with hands-on experience in AI/ML
+              and software development projects.
+            </p>
+            <h2 class="biodata-about-label">About Me</h2>
+            <p class="card-text">
+              Passionate about problem-solving, emerging technologies, and building innovative real-world solutions.
+            </p>
+          </div>
+
+          <div class="about-illustration" aria-hidden="true">
+            <svg viewBox="0 0 260 220" fill="none">
+              <defs>
+                <linearGradient id="bioGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#f5c542" />
+                  <stop offset="50%" stop-color="#d4af37" />
+                  <stop offset="100%" stop-color="#e6c77a" />
+                </linearGradient>
+              </defs>
+              <circle cx="130" cy="110" r="88" stroke="url(#bioGold)" stroke-width="1.2" stroke-dasharray="5 6" opacity="0.55" />
+              <circle cx="130" cy="110" r="64" stroke="url(#bioGold)" stroke-width="1.4" opacity="0.85" />
+              <polygon points="130,34 196,72 196,148 130,186 64,148 64,72" stroke="url(#bioGold)" stroke-width="1.2" opacity="0.45" />
+              <path d="M90 110h80M130 70v80" stroke="url(#bioGold)" stroke-width="1" opacity="0.35" />
+              <circle cx="130" cy="110" r="24" fill="#141109" stroke="url(#bioGold)" stroke-width="1.8" />
+              <text x="130" y="116" text-anchor="middle" fill="#e6c77a" font-family="Playfair Display, Georgia, serif" font-size="16" font-weight="600" letter-spacing="1.5">SGA</text>
+              <circle cx="130" cy="22" r="3" fill="#f5c542" />
+              <circle cx="218" cy="110" r="3" fill="#d4af37" />
+              <circle cx="42" cy="110" r="3" fill="#e6c77a" />
+            </svg>
+          </div>
+        </article>
+      </section>
+
+      <!-- 2. Personal Details -->
+      <section id="personal-details" class="biodata-section" aria-labelledby="details-heading">
+        <header class="biodata-section-header reveal">
+          <p class="section-eyebrow">Profile Matrix</p>
+          <h2 id="details-heading" class="section-title">Personal Details</h2>
+          <div class="decorative-line" aria-hidden="true"></div>
+        </header>
+
+        <div class="details-grid">
+          <!-- 1. Full Name -->
+          <article class="gold-card detail-card reveal">
+            <div class="detail-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <circle cx="12" cy="8" r="4" />
+                <path stroke-linecap="round" d="M5 20c0-3.4 3.1-6 7-6s7 2.6 7 6" />
+              </svg>
+            </div>
+            <div>
+              <p class="detail-label">Full Name</p>
+              <p class="detail-value">Sneha Ganapati Ambiga</p>
+            </div>
+          </article>
+
+          <!-- 2. Date of Birth -->
+          <article class="gold-card detail-card reveal">
+            <div class="detail-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <rect x="3" y="5" width="18" height="16" rx="2" />
+                <path stroke-linecap="round" d="M8 3v4M16 3v4M3 10h18" />
+              </svg>
+            </div>
+            <div>
+              <p class="detail-label">Date of Birth</p>
+              <p class="detail-value">22/07/2006</p>
+            </div>
+          </article>
+
+          <!-- 3. Gender -->
+          <article class="gold-card detail-card reveal">
+            <div class="detail-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <circle cx="12" cy="12" r="5" />
+                <path stroke-linecap="round" d="M12 17v5M9.5 19.5h5" />
+              </svg>
+            </div>
+            <div>
+              <p class="detail-label">Gender</p>
+              <p class="detail-value">Female</p>
+            </div>
+          </article>
+
+          <!-- 4. Nationality -->
+          <article class="gold-card detail-card reveal">
+            <div class="detail-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 0 0 18M12 3a14 14 0 0 1 0 18" />
+              </svg>
+            </div>
+            <div>
+              <p class="detail-label">Nationality</p>
+              <p class="detail-value">Indian</p>
+            </div>
+          </article>
+
+          <!-- 5. Address -->
+          <article class="gold-card detail-card reveal">
+            <div class="detail-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.7 7-11a7 7 0 1 0-14 0c0 5.3 7 11 7 11Z" />
+                <circle cx="12" cy="10" r="2.5" />
+              </svg>
+            </div>
+            <div>
+              <p class="detail-label">Address</p>
+              <p class="detail-value">Honnavara, Uttarakannada</p>
+            </div>
+          </article>
+
+          <!-- 6. Email -->
+          <article class="gold-card detail-card reveal">
+            <div class="detail-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="m4 7 8 6 8-6" />
+              </svg>
+            </div>
+            <div>
+              <p class="detail-label">Email</p>
+              <p class="detail-value"><a href="mailto:snehaambiga2006@gmail.com">snehaambiga2006@gmail.com</a></p>
+            </div>
+          </article>
+
+          <!-- 7. Phone -->
+          <article class="gold-card detail-card reveal">
+            <div class="detail-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7A2 2 0 0 1 22 16.9Z" />
+              </svg>
+            </div>
+            <div>
+              <p class="detail-label">Phone</p>
+              <p class="detail-value"><a href="tel:9535970678">9535970678</a></p>
+            </div>
+          </article>
+
+          <!-- 8. Languages Known -->
+          <article class="gold-card detail-card reveal">
+            <div class="detail-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 5h10M9 3v2m0 0c0 4.5-2.5 8-5 9.5M6.5 9.5c1.5 2 3.5 3.8 5.5 4.5" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="m13 20 3.5-9L20 20m-5.8-2.5h4.6" />
+              </svg>
+            </div>
+            <div>
+              <p class="detail-label">Languages Known</p>
+              <p class="detail-value">English, Kannada, Hindi</p>
+            </div>
+          </article>
+
+          <!-- 9. Hobbies -->
+          <article class="gold-card detail-card reveal">
+            <div class="detail-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 20.5s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10.5c0 5.5-7 10-7 10Z" />
+              </svg>
+            </div>
+            <div>
+              <p class="detail-label">Hobbies</p>
+              <p class="detail-value">Writing, Drawing, Making Crafts</p>
+            </div>
+          </article>
+
+          <!-- 10. Interests -->
+          <article class="gold-card detail-card reveal">
+            <div class="detail-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m12 3 2.5 5.5L20 9.3l-4 4 1 5.7-5-2.7-5 2.7 1-5.7-4-4 5.5-.8L12 3Z" />
+              </svg>
+            </div>
+            <div>
+              <p class="detail-label">Interests</p>
+              <p class="detail-value">AI/ML, Web Development, Software Engineering &amp; Problem Solving</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 3. Education Timeline -->
+      <section id="education" class="biodata-section" aria-labelledby="education-heading">
+        <header class="biodata-section-header reveal">
+          <p class="section-eyebrow">Academic Journey</p>
+          <h2 id="education-heading" class="section-title">Education</h2>
+          <div class="decorative-line" aria-hidden="true"></div>
+        </header>
+
+        <article class="gold-card biodata-timeline-card reveal">
+          <div class="timeline">
+            <!-- EDIT: College / Degree -->
+            <div class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="timeline-period">09/2024 – Present</span>
+              <h3 class="timeline-title">B.E. in Computer Science &amp; Engineering</h3>
+              <p class="timeline-subtitle">Canara Engineering College</p>
+              <p class="timeline-detail">CGPA: 9.16/10 &bull; Bantwal, DK</p>
+            </div>
+
+            <!-- EDIT: Pre-University -->
+            <div class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="timeline-period">03/2022 – 02/2024</span>
+              <h3 class="timeline-title">Pre-University Education — PCMB</h3>
+              <p class="timeline-subtitle">Shree Dharmasthala Manjunatheshwara PU College</p>
+              <p class="timeline-detail">Percentage: 92% &bull; Karnataka State Board &bull; Honnavara, UK</p>
+            </div>
+
+            <!-- EDIT: SSLC / High School -->
+            <div class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="timeline-period">06/2019 – 03/2022</span>
+              <h3 class="timeline-title">SSLC — Secondary School Leaving Certificate</h3>
+              <p class="timeline-subtitle">Shree Subramhanya Highschool, Kavalakki</p>
+              <p class="timeline-detail">Percentage: 98.56% &bull; Karnataka State Board &bull; Kavalakki, UK</p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- 4. Skills Grid -->
+      <section id="skills" class="biodata-section" aria-labelledby="skills-heading">
+        <header class="biodata-section-header reveal">
+          <p class="section-eyebrow">Technical Stack</p>
+          <h2 id="skills-heading" class="section-title">Skills</h2>
+          <div class="decorative-line" aria-hidden="true"></div>
+        </header>
+
+        <!--
+          HOW TO ADD OR REMOVE SKILLS:
+          - To remove a skill: delete its <article class="gold-card skill-card">...</article> block.
+          - To add a skill: copy any <article class="gold-card skill-card"> block below,
+            update the Devicon class (from https://devicon.dev/), the fallback text badge,
+            and the <h3 class="skill-card-name"> label.
+          - If a Devicon logo fails to load (e.g., offline), JS automatically shows the gold text badge.
+        -->
+        <div class="skills-logo-grid">
+          <!-- EDIT: Skill 1 -->
+          <article class="gold-card skill-card reveal">
+            <div class="skill-card-logo">
+              <i class="devicon-html5-plain colored skill-devicon" aria-hidden="true"></i>
+              <span class="skill-fallback-badge" aria-hidden="true">HTML5</span>
+            </div>
+            <h3 class="skill-card-name">HTML5</h3>
+          </article>
+
+          <!-- EDIT: Skill 2 -->
+          <article class="gold-card skill-card reveal">
+            <div class="skill-card-logo">
+              <i class="devicon-css3-plain colored skill-devicon" aria-hidden="true"></i>
+              <span class="skill-fallback-badge" aria-hidden="true">CSS3</span>
+            </div>
+            <h3 class="skill-card-name">CSS3</h3>
+          </article>
+
+          <!-- EDIT: Skill 3 -->
+          <article class="gold-card skill-card reveal">
+            <div class="skill-card-logo">
+              <i class="devicon-javascript-plain colored skill-devicon" aria-hidden="true"></i>
+              <span class="skill-fallback-badge" aria-hidden="true">JS</span>
+            </div>
+            <h3 class="skill-card-name">JavaScript</h3>
+          </article>
+
+          <!-- EDIT: Skill 4 -->
+          <article class="gold-card skill-card reveal">
+            <div class="skill-card-logo">
+              <i class="devicon-python-plain colored skill-devicon" aria-hidden="true"></i>
+              <span class="skill-fallback-badge" aria-hidden="true">PY</span>
+            </div>
+            <h3 class="skill-card-name">Python</h3>
+          </article>
+
+          <!-- EDIT: Skill 5 -->
+          <article class="gold-card skill-card reveal">
+            <div class="skill-card-logo">
+              <i class="devicon-java-plain colored skill-devicon" aria-hidden="true"></i>
+              <span class="skill-fallback-badge" aria-hidden="true">JAVA</span>
+            </div>
+            <h3 class="skill-card-name">Java</h3>
+          </article>
+
+          <!-- EDIT: Skill 6 -->
+          <article class="gold-card skill-card reveal">
+            <div class="skill-card-logo">
+              <i class="devicon-c-plain colored skill-devicon" aria-hidden="true"></i>
+              <span class="skill-fallback-badge" aria-hidden="true">C</span>
+            </div>
+            <h3 class="skill-card-name">C</h3>
+          </article>
+
+          <!-- EDIT: Skill 7 -->
+          <article class="gold-card skill-card reveal">
+            <div class="skill-card-logo">
+              <i class="devicon-git-plain colored skill-devicon" aria-hidden="true"></i>
+              <span class="skill-fallback-badge" aria-hidden="true">GIT</span>
+            </div>
+            <h3 class="skill-card-name">Git</h3>
+          </article>
+
+          <!-- EDIT: Skill 8 (GitHub monochrome icon uses gold tint directly for dark-mode contrast) -->
+          <article class="gold-card skill-card reveal">
+            <div class="skill-card-logo">
+              <i class="devicon-github-original skill-devicon" aria-hidden="true"></i>
+              <span class="skill-fallback-badge" aria-hidden="true">GH</span>
+            </div>
+            <h3 class="skill-card-name">GitHub</h3>
+          </article>
+
+          <!-- EDIT: Skill 9 -->
+          <article class="gold-card skill-card reveal">
+            <div class="skill-card-logo">
+              <i class="devicon-mysql-plain colored skill-devicon" aria-hidden="true"></i>
+              <span class="skill-fallback-badge" aria-hidden="true">SQL</span>
+            </div>
+            <h3 class="skill-card-name">MySQL</h3>
+          </article>
+
+          <!-- EDIT: Skill 10 -->
+          <article class="gold-card skill-card reveal">
+            <div class="skill-card-logo">
+              <i class="devicon-sqlite-plain colored skill-devicon" aria-hidden="true"></i>
+              <span class="skill-fallback-badge" aria-hidden="true">SQLITE</span>
+            </div>
+            <h3 class="skill-card-name">SQLite</h3>
+          </article>
+
+          <!-- EDIT: Skill 11 -->
+          <article class="gold-card skill-card reveal">
+            <div class="skill-card-logo">
+              <i class="devicon-flask-original skill-devicon" aria-hidden="true"></i>
+              <span class="skill-fallback-badge" aria-hidden="true">FLASK</span>
+            </div>
+            <h3 class="skill-card-name">Flask</h3>
+          </article>
+
+          <!-- EDIT: Skill 12 -->
+          <article class="gold-card skill-card reveal">
+            <div class="skill-card-logo">
+              <i class="devicon-react-original colored skill-devicon" aria-hidden="true"></i>
+              <span class="skill-fallback-badge" aria-hidden="true">REACT</span>
+            </div>
+            <h3 class="skill-card-name">React.js</h3>
+          </article>
+
+          <!-- EDIT: Skill 13 -->
+          <article class="gold-card skill-card reveal">
+            <div class="skill-card-logo">
+              <i class="devicon-numpy-plain colored skill-devicon" aria-hidden="true"></i>
+              <span class="skill-fallback-badge" aria-hidden="true">NUMPY</span>
+            </div>
+            <h3 class="skill-card-name">NumPy</h3>
+          </article>
+
+          <!-- EDIT: Skill 14 -->
+          <article class="gold-card skill-card reveal">
+            <div class="skill-card-logo">
+              <i class="devicon-pandas-plain colored skill-devicon" aria-hidden="true"></i>
+              <span class="skill-fallback-badge" aria-hidden="true">PANDAS</span>
+            </div>
+            <h3 class="skill-card-name">Pandas</h3>
+          </article>
+
+          <!-- EDIT: Skill 15 (Text-badge fallback used directly where no Devicon glyph exists) -->
+          <article class="gold-card skill-card reveal">
+            <div class="skill-card-logo is-fallback">
+              <span class="skill-fallback-badge" aria-hidden="true">XGB</span>
+            </div>
+            <h3 class="skill-card-name">XGBoost</h3>
+          </article>
+
+          <!-- EDIT: Skill 16 -->
+          <article class="gold-card skill-card reveal">
+            <div class="skill-card-logo">
+              <i class="devicon-vscode-plain colored skill-devicon" aria-hidden="true"></i>
+              <span class="skill-fallback-badge" aria-hidden="true">VSC</span>
+            </div>
+            <h3 class="skill-card-name">VS Code</h3>
+          </article>
+
+          <!-- EDIT: Skill 17 -->
+          <article class="gold-card skill-card reveal">
+            <div class="skill-card-logo">
+              <i class="devicon-postman-plain colored skill-devicon" aria-hidden="true"></i>
+              <span class="skill-fallback-badge" aria-hidden="true">API</span>
+            </div>
+            <h3 class="skill-card-name">Postman</h3>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Shared Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="decorative-line decorative-line--center" aria-hidden="true"></div>
+      <p class="footer-text">&copy; 2026 Sneha G A | Designed with <span aria-label="love">❤️</span></p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

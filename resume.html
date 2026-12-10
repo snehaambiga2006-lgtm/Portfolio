@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="My Resume — Sneha G A. View, download, or print the uploaded PDF resume." />
+  <title>My Resume | Sneha G A</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="resume">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <canvas id="gold-particles" class="particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- Shared Site Header & Navigation (no active highlight on Resume page) -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="Sneha G A — Home">
+        <span class="brand-monogram" aria-hidden="true">S</span>
+        <span class="brand-name">Sneha G A</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-controls="primary-nav"
+        aria-expanded="false"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="biodata.html" class="nav-link">Bio-Data</a></li>
+          <li><a href="certifications.html" class="nav-link">Certifications</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Resume Header & Actions -->
+    <section class="page-hero resume-page-hero">
+      <div class="container page-hero-inner">
+        <div>
+          <p class="page-eyebrow">Curriculum Vitae</p>
+          <h1 class="page-title">My Resume</h1>
+        </div>
+
+        <div class="page-hero-actions no-print">
+          <a href="assets/resume.pdf" download="Sneha_G_A_Resume.pdf" class="btn btn-primary" id="download-resume-btn">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" />
+            </svg>
+            <span>Download Resume</span>
+          </a>
+
+          <button type="button" id="print-resume-btn" class="btn btn-outline">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+              <rect x="6" y="14" width="12" height="7" />
+            </svg>
+            <span>Print Resume</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full-Width Embedded PDF Resume -->
+    <section class="section resume-viewer-section" aria-label="Embedded Resume Document">
+      <div class="container">
+        <!--
+          HOW TO UPLOAD YOUR RESUME:
+          Save your PDF file at "assets/resume.pdf".
+          It will automatically display inside the gold-bordered frame below.
+        -->
+        <div class="resume-pdf-frame gold-card">
+          <object
+            id="resume-pdf-object"
+            data="assets/resume.pdf"
+            type="application/pdf"
+            class="resume-pdf-object"
+            aria-label="Embedded PDF Resume of Sneha G A"
+          >
+            <!-- Native browser fallback when PDF cannot display inline -->
+            <div class="resume-fallback-box">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 2v6h6M12 18v-6M9 15l3 3 3-3" />
+                </svg>
+              </div>
+              <h2 class="card-title">Resume Preview</h2>
+              <p class="card-text">
+                Resume not uploaded yet. Add your file at <code>assets/resume.pdf</code>
+              </p>
+              <a href="assets/resume.pdf" download="Sneha_G_A_Resume.pdf" class="btn btn-primary no-print">
+                <span>Download Resume</span>
+              </a>
+            </div>
+          </object>
+
+          <!-- JS-controlled fallback when assets/resume.pdf is missing (HTTP 404 or load error) -->
+          <div id="resume-fallback-card" class="resume-fallback-box" hidden>
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 2v6h6M12 18v-6M9 15l3 3 3-3" />
+              </svg>
+            </div>
+            <h2 class="card-title">Resume Preview</h2>
+            <p class="card-text">
+              Resume not uploaded yet. Add your file at <code>assets/resume.pdf</code>
+            </p>
+            <a href="assets/resume.pdf" download="Sneha_G_A_Resume.pdf" class="btn btn-primary no-print">
+              <span>Download Resume</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="decorative-line decorative-line--center" aria-hidden="true"></div>
+      <p class="footer-text">&copy; 2026 Sneha G A | Designed with <span aria-label="love">❤️</span></p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
