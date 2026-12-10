@@ -303,30 +303,55 @@ function initResumePrint() {
   const printBtn = document.getElementById('print-resume-btn');
   if (!printBtn) return;
 
+  if (typeof window.print !== 'function') {
+    printBtn.hidden = true;
+    return;
+  }
+
   printBtn.addEventListener('click', () => {
     window.print();
   });
 }
 
 function initResumePdfFallback() {
+  const pdfFrame = document.getElementById('resume-pdf-frame');
   const pdfObject = document.getElementById('resume-pdf-object');
+  const mobileCard = document.getElementById('resume-mobile-card');
   const fallbackCard = document.getElementById('resume-fallback-card');
+  const fallbackMsg = document.getElementById('resume-fallback-message');
   if (!pdfObject || !fallbackCard) return;
 
-  const showFallback = () => {
+  // Prefer the dedicated mobile-friendly card on touch mobile browsers (even in landscape)
+  const isMobilePdfBrowser =
+    typeof window.matchMedia === 'function' &&
+    window.matchMedia('(pointer: coarse)').matches &&
+    /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+
+  if (isMobilePdfBrowser && pdfFrame) {
+    pdfFrame.classList.add('is-mobile-pdf');
+  }
+
+  const showFallback = (missingFile = false) => {
     pdfObject.hidden = true;
+    if (mobileCard) mobileCard.hidden = true;
+    if (fallbackMsg && missingFile) {
+      fallbackMsg.innerHTML =
+        'Resume preview is currently unavailable. Add your file at <code>assets/resume.pdf</code> or try the options below.';
+    }
     fallbackCard.hidden = false;
   };
 
-  pdfObject.addEventListener('error', showFallback);
+  pdfObject.addEventListener('error', () => showFallback(false));
 
   if (window.location.protocol !== 'file:' && typeof window.fetch === 'function') {
     fetch(pdfObject.getAttribute('data') || 'assets/resume.pdf', { method: 'HEAD' })
       .then((res) => {
-        if (!res.ok) showFallback();
+        if (res.status === 404 || res.status === 410) {
+          showFallback(true);
+        }
       })
       .catch(() => {
-        // Ignore network errors and allow native <object> fallback to handle display
+        // Ignore network errors and allow native <object> fallback or mobile card to handle display
       });
   }
 }

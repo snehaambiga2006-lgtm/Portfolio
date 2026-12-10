@@ -965,6 +965,30 @@ ul {
   padding: 2.5rem 1.5rem;
 }
 
+.resume-fallback-box .card-text {
+  max-width: 48ch;
+}
+
+.resume-mobile-card {
+  display: none;
+}
+
+.resume-pdf-frame.is-mobile-pdf .resume-pdf-object {
+  display: none;
+}
+
+.resume-pdf-frame.is-mobile-pdf .resume-mobile-card {
+  display: flex;
+}
+
+.resume-fallback-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.85rem;
+  margin-top: 0.35rem;
+}
+
 .resume-fallback-box[hidden],
 .resume-pdf-object[hidden] {
   display: none !important;
@@ -1639,6 +1663,19 @@ textarea.form-control {
   .card-grid--4 {
     grid-template-columns: 1fr;
   }
+
+  .resume-pdf-object {
+    display: none;
+  }
+
+  .resume-mobile-card {
+    display: flex;
+  }
+
+  .resume-fallback-box {
+    min-height: auto;
+    padding: 2.25rem 1.25rem;
+  }
 }
 
 @media (max-width: 480px) {
@@ -1650,7 +1687,15 @@ textarea.form-control {
     padding: 1.35rem;
   }
 
-  .hero-actions .btn {
+  .resume-pdf-frame {
+    padding: 0;
+  }
+
+  .hero-actions .btn,
+  .page-hero-actions,
+  .page-hero-actions .btn,
+  .resume-fallback-actions,
+  .resume-fallback-actions .btn {
     width: 100%;
   }
 
@@ -1735,6 +1780,10 @@ textarea.form-control {
   .resume-pdf-object {
     height: 92vh !important;
     background: #ffffff !important;
+  }
+
+  .resume-pdf-object:not([hidden]) {
+    display: block !important;
   }
 
   main,

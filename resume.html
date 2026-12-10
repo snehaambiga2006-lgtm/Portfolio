@@ -62,6 +62,14 @@
         </div>
 
         <div class="page-hero-actions no-print">
+          <a href="assets/resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline" id="view-resume-btn">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z" />
+              <circle cx="12" cy="12" r="2.75" />
+            </svg>
+            <span>View Resume</span>
+          </a>
+
           <a href="assets/resume.pdf" download="Sneha_G_A_Resume.pdf" class="btn btn-primary" id="download-resume-btn">
             <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" />
@@ -80,15 +88,16 @@
       </div>
     </section>
 
-    <!-- Full-Width Embedded PDF Resume -->
-    <section class="section resume-viewer-section" aria-label="Embedded Resume Document">
+    <!-- Full-Width Embedded PDF Resume (Desktop) & Mobile-Friendly Options -->
+    <section class="section resume-viewer-section" aria-label="Resume Document Viewer">
       <div class="container">
         <!--
           HOW TO UPLOAD YOUR RESUME:
           Save your PDF file at "assets/resume.pdf".
-          It will automatically display inside the gold-bordered frame below.
+          It will automatically display inside the gold-bordered frame on desktop,
+          and provide direct View & Download options on mobile.
         -->
-        <div class="resume-pdf-frame gold-card">
+        <div class="resume-pdf-frame gold-card" id="resume-pdf-frame">
           <object
             id="resume-pdf-object"
             data="assets/resume.pdf"
@@ -96,39 +105,71 @@
             class="resume-pdf-object"
             aria-label="Embedded PDF Resume of Sneha G A"
           >
-            <!-- Native browser fallback when PDF cannot display inline -->
+            <!-- Native browser fallback when embedded PDF cannot display inline -->
             <div class="resume-fallback-box">
               <div class="card-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z" />
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 2v6h6M12 18v-6M9 15l3 3 3-3" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 2v6h6M16 13H8M16 17H8M10 9H8" />
                 </svg>
               </div>
-              <h2 class="card-title">Resume Preview</h2>
+              <h2 class="card-title">Inline Preview Unavailable</h2>
               <p class="card-text">
-                Resume not uploaded yet. Add your file at <code>assets/resume.pdf</code>
+                Your browser cannot display the embedded PDF here. Open the resume directly in a new tab or download a copy below.
               </p>
-              <a href="assets/resume.pdf" download="Sneha_G_A_Resume.pdf" class="btn btn-primary no-print">
-                <span>Download Resume</span>
-              </a>
+              <div class="resume-fallback-actions no-print">
+                <a href="assets/resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                  <span>View Resume</span>
+                </a>
+                <a href="assets/resume.pdf" download="Sneha_G_A_Resume.pdf" class="btn btn-outline">
+                  <span>Download Resume</span>
+                </a>
+              </div>
             </div>
           </object>
 
-          <!-- JS-controlled fallback when assets/resume.pdf is missing (HTTP 404 or load error) -->
-          <div id="resume-fallback-card" class="resume-fallback-box" hidden>
+          <!-- Mobile-friendly resume card shown on mobile viewports & mobile browsers -->
+          <div id="resume-mobile-card" class="resume-fallback-box resume-mobile-card no-print">
             <div class="card-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z" />
-                <path stroke-linecap="round" stroke-linejoin="round" d="M14 2v6h6M12 18v-6M9 15l3 3 3-3" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 2v6h6M16 13H8M16 17H8M10 9H8" />
               </svg>
             </div>
-            <h2 class="card-title">Resume Preview</h2>
+            <h2 class="card-title">View or Download Resume</h2>
             <p class="card-text">
-              Resume not uploaded yet. Add your file at <code>assets/resume.pdf</code>
+              Embedded PDF previews are often limited on mobile browsers. Open the PDF directly in a new tab for smooth reading or download a copy to your device.
             </p>
-            <a href="assets/resume.pdf" download="Sneha_G_A_Resume.pdf" class="btn btn-primary no-print">
-              <span>Download Resume</span>
-            </a>
+            <div class="resume-fallback-actions">
+              <a href="assets/resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <span>View Resume</span>
+              </a>
+              <a href="assets/resume.pdf" download="Sneha_G_A_Resume.pdf" class="btn btn-outline">
+                <span>Download Resume</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- JS-controlled fallback when embedded viewer fails or assets/resume.pdf is unavailable -->
+          <div id="resume-fallback-card" class="resume-fallback-box no-print" hidden>
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 2v6h6M16 13H8M16 17H8M10 9H8" />
+              </svg>
+            </div>
+            <h2 class="card-title">Embedded Viewer Unavailable</h2>
+            <p class="card-text" id="resume-fallback-message">
+              Unable to display the embedded PDF preview right now. Use the options below to open the resume in a new tab or download it.
+            </p>
+            <div class="resume-fallback-actions">
+              <a href="assets/resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <span>View Resume</span>
+              </a>
+              <a href="assets/resume.pdf" download="Sneha_G_A_Resume.pdf" class="btn btn-outline">
+                <span>Download Resume</span>
+              </a>
+            </div>
           </div>
         </div>
       </div>
